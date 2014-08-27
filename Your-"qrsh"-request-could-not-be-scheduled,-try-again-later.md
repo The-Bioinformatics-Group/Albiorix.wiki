@@ -1,1 +1,1 @@
-This means that the queue you tried to submit you analysis to is fully occupied at the moment. You could either do as the error message says and try again later, or submit you analysis again to a different queue.
+This means that the queue you tried to submit you analysis to is fully occupied at the moment. You could either do as the error message says and try again later, or submit your analysis again to a different queue.
