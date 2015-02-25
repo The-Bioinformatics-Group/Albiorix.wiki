@@ -21,4 +21,5 @@ Add correct host key in /Users/mats/.ssh/known_hosts to get rid of this message.
 Offending key in /Users/mats/.ssh/known_hosts:3
 RSA host key for albiorix.bioenv.gu.se has changed and you have requested strict checking.
 Host key verification failed.
+
 mats@Slartibartfasts:~$
