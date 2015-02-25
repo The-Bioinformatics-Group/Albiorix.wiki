@@ -10,6 +10,7 @@
 
 ### Installed in:
 /usr/local/bin/
+
 /usr/local/bin/phylogeny/
 
 ### Notes:
