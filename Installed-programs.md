@@ -1,1 +1,1 @@
-Coming soon.
+[MrBayes](https://github.com/mtop/albiorix/wiki/MrBayes)
