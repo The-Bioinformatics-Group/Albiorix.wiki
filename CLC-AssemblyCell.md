@@ -29,4 +29,4 @@
 /state/partition3/CLC-AssemblyCell/clc-assembly-cell-* on "node0"
 
 ### Notes:
-High disk I/O. Therefore, move your data to one of the directories in /state/partition* before you run an analysis.
+High on disk I/O. Therefore, move your data to one of the directories in /state/partition* on node0 before you run an analysis.
