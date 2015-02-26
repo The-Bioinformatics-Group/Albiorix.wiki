@@ -23,3 +23,6 @@ RSA host key for albiorix.bioenv.gu.se has changed and you have requested strict
 Host key verification failed.
 
 mats@Slartibartfasts:~$
+
+***
+This usually means that there is some maintenance work going on on ALbiorix at the moment. When we are setting up a new login node, for example, then this usually occurs.    
