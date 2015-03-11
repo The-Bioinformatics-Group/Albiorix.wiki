@@ -1,2 +1,3 @@
 * [Calculate Coverage from BAM file](https://github.com/local-minimum/bioinformatics-notes/wiki/Calulate-coverage)
 * [Tobias UCE tutorial](https://github.com/tobiashofmann88/NGS/wiki/Tobias-UCE-tutorial)
+* [My test page](https://github.com/mtop/albiorix/wiki/Test-page)
