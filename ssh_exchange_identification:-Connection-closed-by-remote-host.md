@@ -1,1 +1,1 @@
-This message is seen when Albiorix is being busy serving logon requests from e.g. a [botnet](http://en.wikipedia.org/wiki/Botnet). Albiorix is under attack. 
+This message has been seen when Albiorix has been busy serving logon requests from e.g. a [botnet](http://en.wikipedia.org/wiki/Botnet).
