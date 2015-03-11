@@ -2,4 +2,5 @@ Welcome to the albiorix wiki!
 
 This wiki contains information about the Albiorix computer cluster and is intended as a help for its users. Want to contribute? Please go ahead and add content.
 
-# [FAQ](https://github.com/mtop/albiorix/wiki/FAQ)
+* [FAQ](https://github.com/mtop/albiorix/wiki/FAQ)
+* [Tutorials](https://github.com/mtop/albiorix/wiki/Tutorials)
