@@ -1,5 +1,6 @@
 ### Command(s):
 * beast.sh
+* qbeast.sh
 * beast2.sh
 
 ### Installed in:
