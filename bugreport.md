@@ -1,12 +1,12 @@
-Command(s):
+### Command(s):
 
 bugreport
 
-Installed in:
+### Installed in:
 
 /usr/local/bin/
 
-Notes:
+### Notes:
 
 Use this command if you have difficulty running a particular program. Let's say that you are running a program like this:
 
