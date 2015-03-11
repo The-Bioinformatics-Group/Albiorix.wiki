@@ -29,7 +29,7 @@ Sometimes when you try to access Albiorix you might see something like this:
 
 This usually means that there is some maintenance work going on on Albiorix at the moment. For example, when a new login node is being installed, then this message usually occurs. 
 
-On your local machine you have a file called ~/.ssh/known_hosts, that keeps track of the "RSA host keys" of remote servers you have accessed. The first time you logon to Albiorix, you see something like this:
+On your local machine you have a file called ~/.ssh/known_hosts, that keeps track of the "RSA host keys" of remote servers you have accessed. The first time you logon to Albiorix, you'll see something like this:
 
     The authenticity of host 'pc178553.dpes.gu.se (183.261.178.553)' can't be established.
     RSA key fingerprint is 4y:8e:19:7e:01:e4:3e:0s:64:93:73:93:5e:d2:91:17.
