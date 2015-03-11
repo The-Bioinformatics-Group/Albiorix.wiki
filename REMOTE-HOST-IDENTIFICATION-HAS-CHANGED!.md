@@ -27,4 +27,15 @@ Sometimes when you try to access Albiorix you might see something like this:
     mats@Slartibartfasts:~$
 
 
-This usually means that there is some maintenance work going on on Albiorix at the moment. For example, when a new login node is being installed, then this message usually occurs. However, it is also possible that the someone is doing something nasty, as the error message says, and that you are should contact the system administrator.  
+This usually means that there is some maintenance work going on on Albiorix at the moment. For example, when a new login node is being installed, then this message usually occurs. 
+
+On your local machine you have a file called ~/.ssh/known_hosts, that keeps track of the "RSA host keys" of remote servers you have accessed. The first time you logon to Albiorix, you see something like this:
+
+    The authenticity of host 'pc178553.dpes.gu.se (183.261.178.553)' can't be established.
+    RSA key fingerprint is 4y:8e:19:7e:01:e4:3e:0s:64:93:73:93:5e:d2:91:17.
+    Are you sure you want to continue connecting (yes/no)?  
+
+If you answer "yes" to this question, the "fingerprint" (i.e. the "RSA host keys") of Albiorix will be stored in the file ~/.ssh/known_hosts, and your computer will then recognise the cluster the next time you try to logon. 
+
+
+However, if there is no maintenance work announced on the mailing list, then there there is also the possible that someone is doing something nasty, as the error message says, and that you should contact the system administrator.  
