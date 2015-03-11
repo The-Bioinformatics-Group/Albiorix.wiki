@@ -4,7 +4,7 @@
 
 ### Installed in:
 * /usr/local/bin/
-* /usr/local/bin/phylogeny/
+* /usr/local/bin/BEASTvX.X.X/bin
 
 ### Notes:
 These scripts are used to submit [BEAST](http://beast.bio.ed.ac.uk/) and [BEAST2](http://beast2.org/) analyses to the queue system. The scripts accepts any options the regular program takes and also requires the name of an input file. 
