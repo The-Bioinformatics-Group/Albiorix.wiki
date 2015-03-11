@@ -1,7 +1,7 @@
 # How to prepare and analyze UCE data - from raw data to ML tree
 Author: Tobias Hofmann
 
-_The following steps are a documentation of the workflow for the processing and analysis of a UCE dataset, using the phyluce software package. The examples of the commands/outputs/config-files are case specific and have to be altered accordingly if used for a different dataset._                     
+_The following steps are a documentation of the workflow for the processing and analysis of a UCE dataset, using the phyluce software package for data preparation and MPEST for species tree inference. The examples of the commands/outputs/config-files are case specific and have to be altered accordingly if used for a different dataset._                     
 
 For the processing of the UCE data with the phyluce software package it is crucial to set /usr/local/anaconda/bin as your working directory . You do this by replacing the "export PATH="...." line in your local ~/.bashrc file with the following:  
 
@@ -26,8 +26,8 @@ Below you find an example of how the content of the config file should look like
 2_S1_L001_R2_001.fastq.gz  
 3_S2_L001_R1_001.fastq.gz  
 etc...  
-First you give the sequences of the two adapters (section "adapters"), then the sequences of the barcodes that were used in the library preparation (section "tag sequences") and which sample they belong to (in this case the samples were given ID numbers 2, 3, 4, etc...). The next section "tag-map" is simply to tell the program how to translate from the file-names of the raw fastq files to the sample IDs used in the previous section "tag sequences". The "names" section at the end of the file is used to define how the output files shall be named, in this example the sample ID's were chosen as the new names, but you could put your species names here or anything you want:
-
+First you give the sequences of the two adapters (section "adapters"), then the sequences of the barcodes that were used in the library preparation (section "tag sequences") and which sample they belong to (in this case the samples were given ID numbers 2, 3, 4, etc...). The next section "tag-map" is simply to tell the program how to translate from the file-names of the raw fastq files to the sample IDs used in the previous section "tag sequences". The "names" section at the end of the file is used to define how the output files shall be named, in this example the sample ID's were chosen as the new names, but you could put your species names here or anything you want:  
+***
 [adapters]  
 i7:GATCGGAAGAGCACACGTCTGAACTCCAGTCAC*ATCTCGTATGCCGTCTTCTGCTTG  
 i5:AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT  
@@ -67,6 +67,7 @@ i5:AATGATACGGCGACCACCGAGATCTACACTCTTTCCCTACACGACGCTCTTCCGATCT
 19_S8:19  
 34_S9:34  
 43_S10:43  
+***
   
 From the folder containing the .conf file and a folder (demultiplexed) with all the zipped demultiplexed reads run the following command (check which location trimmomatic is installed in):
 
@@ -81,7 +82,7 @@ If you find that some of the files return the error message "unexpected end of f
 ## 3. Mapping
 
 The mapping can be done with different programs (documentation: https://github.com/faircloth-lab/phyluce/blob/master/docs/assembly.rst), which are all part of the phyluce package (assemblo_velvet, assemblo_abyss and assemblo_trinity). All three programs work very similarly. You need to create a configuration file first (assembly.conf) which is the same for all three programs and contains the information of the sample ID and the path to the respective file-folder (see example below), which is containing the trimmed files resulting from the above steps.  
-  
+***  
 [samples]  
 2:/home/tobias/NGS_data/data/uce-clean/2  
 3:/home/tobias/NGS_data/data/uce-clean/3  
@@ -93,6 +94,7 @@ The mapping can be done with different programs (documentation: https://github.c
 19:/home/tobias/NGS_data/data/uce-clean/19  
 34:/home/tobias/NGS_data/data/uce-clean/34  
 43:/home/tobias/NGS_data/data/uce-clean/43  
+***
   
 After creating the .conf file you want to run one of the three above mentioned programs to assemble your reads. You can only do this from node0 and you should reserve 12 cores with the following login command:  
   
@@ -119,16 +121,14 @@ It is VERY IMPORTANT in this step that the names of the .fasta files are in the 
 genus_species1.fasta  
 When trying to run the command below with the fasta files being named by e.g. their ID no. (i.e. 2.contigs.fasta, 3.contigs.fasta, etc.), the following error occurrs:  
 
-`2015-01-27 10:40:05,710 - match_contigs_to_probes - CRITICAL - Database already exists`
-`2015-01-27 10:40:05,710 - match_contigs_to_probes - CRITICAL - Cannot create database`
-`Traceback (most recent call last):`
-  `File "/usr/local/anaconda/bin/match_contigs_to_probes.py", line 340, in <module>`
-    `main()`
-  `File "/usr/local/anaconda/bin/match_contigs_to_probes.py", line 254, in main`
-    `uces`
-  `File "/usr/local/anaconda/bin/match_contigs_to_probes.py", line 129, in create_probe_database`
-    `raise sqlite3.OperationalError("Cannot create database")`
-`sqlite3.OperationalError: Cannot create database`  
+> 2015-01-27 10:40:05,710 - match_contigs_to_probes - CRITICAL - Database already exists  
+> 2015-01-27 10:40:05,710 - match_contigs_to_probes - CRITICAL - Cannot create database  
+> Traceback (most recent call last):  
+>   File "/usr/local/anaconda/bin/match_contigs_to_probes.py", line 340, in <module> main()  
+>   File "/usr/local/anaconda/bin/match_contigs_to_probes.py", line 254, in main uces  
+>   File "/usr/local/anaconda/bin/match_contigs_to_probes.py", line 129, in create_probe_database  
+>     raise sqlite3.OperationalError("Cannot create database")  
+> sqlite3.OperationalError: Cannot create database  
   
 Match_contigs_to_probes creates a .lastz file for each sample, but for now what is interesting is the probe.matches.sqlite file which can be opened with sqlite3:  
   
@@ -167,7 +167,7 @@ You might also want to generate another excel file "incomplete.csv", containing 
 `sqlite> SELECT * FROM matches LIMIT 3000;`  
   
 In the next step we are extracting the loci that we want (either complete or incomplete dataset, we are using the program get_match_counts.py) and write them into a .conf config file for the program get_fastas_from_match_counts.py to extract the desired sequences from the assembled UCE fasta files. Therefore we first need to create a .conf file for get_match_counts.py listing the taxa we want to include. The .conf file (datasets.conf) should look like in this example:  
-  
+***  
 [complete]  
 a_a2  
 a_a3  
@@ -179,7 +179,7 @@ a_a17
 a_a19  
 a_a34  
 a_a43  
-  
+***  
 Create an empty directory ("dataset") and run the following command from node0 to create a .conf file (complete.conf) for the complete dataset. A different command can be used to create a config file for the incomplete dataset (see https://github.com/faircloth-lab/phyluce/blob/master/docs/uce-processing.rst#id8). At this step one can also download additional UCE data (outgroups etc. and include them into the above dataset.conf file (see link above):  
   
 `$ get_match_counts.py --locus-db probe.matches.sqlite --taxon-list-config datasets.conf --taxon-group 'complete' --output dataset/complete.conf`  
@@ -230,7 +230,7 @@ You can also create bootstrap replicates using cloudforest. The following comman
 The genetrees in the genetrees.tre file from cloudforest need to be formatted before using the data for MPEST. This is done by removing all the information around the actual tree (e.g. tree 'chrm=uce-6496,model=HKY' = [&U]) and the branchlength information, as branchlengths are not considered by mpest anyway and can cause complications. These changes can be done easily with the replace function in a texteditor or the sed or perl command. The edited trees have to be rooted. This can be done on the following webpage:  
 http://bioinformatics.publichealth.uga.edu/SpeciesTreeAnalysis/RerootTree/unrooted2rooted.php  
 Then you need to create a control file ("control") for MPEST in order to run the program. The control file contains information about which sequences are assigned to which taxon and how many gene trees you put in and how many iterations you want the program to run etc. For more information see the [MPEST](http://www.google.se/url?sa=t&rct=j&q=&esrc=s&source=web&cd=2&ved=0CCcQFjAB&url=http%3A%2F%2Fmp-est.googlecode.com%2Ffiles%2Fmanual_mpest_1.1.pdf&ei=TI7_VLvkMoTgyQPtooHAAg&usg=AFQjCNEpsMiQy8jK0m0NnfBgJ7ct_S8zJA&sig2=sIsMg93nkoO-pN-VQHWtKA&bvm=bv.87611401,d.bGQ&cad=rjt) manual. The control file should look e.g. like this:  
-  
+***
 genetrees_rooted.tree  
 0  
 6950387  	
@@ -247,7 +247,7 @@ topaza_19 1 a_a19
 topaza_34 1 a_a34  
 topaza_43 1 a_a43  
 0  
-  
+***
 Now, run mpest:  
   
 `$ mpest control`  
@@ -268,7 +268,7 @@ Rename them all into .tree files by running this command:
 `$ for i in bootstrap*; do mv $i $i.tree; done`  
   
 Now we must create an individual control file for each .tree file. Therefore print the list of the 1000 .tree files into a textdocument and insert the information required for the control file after each tree-file name, resulting into something like this:  
-  
+***
 bootstrap000.tree  
 0  
 6950387  
@@ -318,7 +318,7 @@ topaza_34 1 a_a34
 topaza_43 1 a_a43  
 0  
 etc...  
-  
+***  
 Note: You probably want to set the amount of independent runs (4th line in control file) to "1" when running all 1000 bootstrap files).  
   
 And ready is your control-file block. Now split the block with the split command (split after 16 lines):  
