@@ -4,3 +4,4 @@ This wiki contains information about the Albiorix computer cluster and is intend
 
 * [FAQ](https://github.com/mtop/albiorix/wiki/FAQ)
 * [Tutorials](https://github.com/mtop/albiorix/wiki/Tutorials)
+* [Installed programs](https://github.com/mtop/albiorix/wiki/Installed-programs)
