@@ -1,3 +1,5 @@
+Programs are generally installed in /usr/local/bin. Below is a list of some of the most used programs and some information that may be useful when running them.
+
 * [BEAST](https://github.com/mtop/albiorix/wiki/BEAST)
 * [CLC-AssemblyCell](https://github.com/mtop/albiorix/wiki/CLC-AssemblyCell)
 * [MrBayes](https://github.com/mtop/albiorix/wiki/MrBayes)
