@@ -4,3 +4,5 @@
 * [bash:-qmb8.sh: No such file or directory](https://github.com/mtop/albiorix/wiki/bash:-qmb8.sh:-No-such-file-or-directory)
 
 * [ssh: connect to host albiorix.bioenv.gu.se port 22: Connection refused](https://github.com/mtop/albiorix/wiki/ssh:-connect-to-host-albiorix.bioenv.gu.se-port-22:-Connection-refused)
+
+* [ssh_exchange_identification: Connection closed by remote host](https://github.com/mtop/albiorix/wiki/ssh_exchange_identification:-Connection-closed-by-remote-host)
