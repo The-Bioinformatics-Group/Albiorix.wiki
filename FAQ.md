@@ -8,3 +8,5 @@
 * [ssh_exchange_identification: Connection closed by remote host](https://github.com/mtop/albiorix/wiki/ssh_exchange_identification:-Connection-closed-by-remote-host)
 
 * [REMOTE HOST IDENTIFICATION HAS CHANGED!](https://github.com/mtop/albiorix/wiki/REMOTE-HOST-IDENTIFICATION-HAS-CHANGED!)
+
+* [Unable to run job: denied: host "compute-0-2.local is no submit host.](https://github.com/mtop/albiorix/wiki/Unable-to-run-job:-denied:-host-%22compute-0-2.local-is-no-submit-host.)
