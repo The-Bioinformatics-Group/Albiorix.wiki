@@ -1,0 +1,1 @@
+This message means that you are trying to submit an analysis to the queue system from one of the compute nodes. Commands like "qmb8.sh", "mb2.sh" or any other SGE script can only be used on the login node. These scripts will take care of the interaction with the queue system and does not require that you first logon to one of the compute noes using "qlogin".
