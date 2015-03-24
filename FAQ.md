@@ -1,4 +1,4 @@
-## Error meassages
+## Error messages
 
 ### Bash
 
@@ -19,3 +19,5 @@
 * [REMOTE HOST IDENTIFICATION HAS CHANGED!](https://github.com/mtop/albiorix/wiki/REMOTE-HOST-IDENTIFICATION-HAS-CHANGED!)
 
 ### Trinity
+
+* [Can't locate COMMON.pm in @INC](https://github.com/mtop/albiorix/wiki/Can%27t-locate-COMMON.pm-in-@INC)
