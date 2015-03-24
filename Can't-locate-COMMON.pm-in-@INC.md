@@ -5,12 +5,12 @@ COMMON.pm is part of Trinity's own Perl library, and Perl can not access this li
 To solve this problem, you need to edit the file "~/.bashrc".
 This can be done by opening the file with a text editor of your choice. You could for example use the text editor nano by typing the following in the command line:
 
-`nano ~/.bashrc`
+    nano ~/.bashrc
 
 
 To the ~/.bashrc file, add the following line:
 
-`export PERL5LIB=/usr/local/opt/perl/lib/site_perl/5.14.2:/usr/local/bin/trinityrnaseq_r20140717/PerlLib`
+    export PERL5LIB=/usr/local/opt/perl/lib/site_perl/5.14.2:/usr/local/bin/trinityrnaseq_r20140717/PerlLib
 
 This line will enable Perl to find and use the Trinity library.
 
