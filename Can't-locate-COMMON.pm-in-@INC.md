@@ -17,12 +17,12 @@ This line will enable Perl to find and use the Trinity library.
 
 Also, if there isn't already a line like that in your ~/.bashrc file, add:
 
-`export PATH=$PATH:/usr/local/bin`
+    export PATH=$PATH:/usr/local/bin
 
 
 After you've done this, save the changes to the file and run the following command:
 
-`source ~/.bashrc`
+    source ~/.bashrc
 
 Note: Make sure that you run the "source" command in the screen where you are going to run Trinity, and after logging in using qlogin. Otherwise, it might not work.
 
@@ -33,6 +33,6 @@ Now, Trinity should be working.
 
 If it still doesn't work, you could try to add the following line to the ~/.bashrc file as well:
 
-`alias perl='/usr/local/opt/perl/bin/perl'`
+    alias perl='/usr/local/opt/perl/bin/perl'
 
 This line will specify what version of Perl that will be used.
