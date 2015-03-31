@@ -5,3 +5,4 @@ Programs are generally installed in /usr/local/bin. Below is a list of some of t
 * [CLC-AssemblyCell](https://github.com/mtop/albiorix/wiki/CLC-AssemblyCell)
 * [DISSECT](https://github.com/mtop/albiorix/wiki/DISSECT-in-BEAST1)
 * [MrBayes](https://github.com/mtop/albiorix/wiki/MrBayes)
+* [Trinity](https://github.com/mtop/albiorix/wiki/Trinity)
