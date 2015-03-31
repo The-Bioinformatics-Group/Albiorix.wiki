@@ -1,3 +1,7 @@
+## Miscellaneous questions
+[How do I contribute to the Albiorix wiki?](https://github.com/mtop/albiorix/wiki/How-do-I-contribute-to-the-Albiorix-wiki%3F) 
+
+
 ## Error messages
 
 ### Bash
