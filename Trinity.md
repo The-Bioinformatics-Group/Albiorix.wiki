@@ -4,6 +4,7 @@ Trinity.pl
 ### Installed in:
 
 /usr/local/bin/
+
 /usr/local/bin/trinityrnaseq_r20140717
 
 ### Notes:
