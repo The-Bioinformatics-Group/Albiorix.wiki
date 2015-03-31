@@ -7,5 +7,5 @@ So, you have just figured out how to get a particular analysis to work, and you 
 
 That's it. From now on, everyone using Albiorix can gain from your experience while every page click, google search or twitter comment will refer back to your Github account. All the credit to you!
 
-One last thing. Don't forget to update the "misc. publications" section of your CV when you are done. 
+One last thing. Don't forget to update the "Misc. publications" section of your CV when you are done. 
  
