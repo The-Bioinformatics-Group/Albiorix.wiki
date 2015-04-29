@@ -12,4 +12,5 @@ Programs are generally installed in /usr/local/bin. Below is a list of some of t
 ### Misc.
 * [bugreport](https://github.com/mtop/albiorix/wiki/bugreport)
 * [LSC](https://github.com/mtop/albiorix/wiki/LSC)
+* [Prokka](https://github.com/mtop/albiorix/wiki/Prokka)
 * [RADtools](https://github.com/mtop/albiorix/wiki/RADtools)
