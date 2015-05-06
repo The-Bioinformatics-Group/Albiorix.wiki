@@ -14,3 +14,4 @@ Programs are generally installed in /usr/local/bin. Below is a list of some of t
 * [LSC](https://github.com/mtop/albiorix/wiki/LSC)
 * [Prokka](https://github.com/mtop/albiorix/wiki/Prokka)
 * [RADtools](https://github.com/mtop/albiorix/wiki/RADtools)
+* [PBJelly](https://github.com/alvaralmstedt/Tutorials/wiki/PBJelly)
