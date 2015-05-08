@@ -3,3 +3,7 @@
 * [Mapping with bowtie2](https://github.com/alvaralmstedt/Tutorials/wiki/Bowtie2-mapping)
 * [Using SpeciesGeoCoder](https://github.com/mtop/speciesgeocoder/wiki/Tutorials)
 * [Using PBJelly to gap-close scaffolds](https://github.com/alvaralmstedt/Tutorials/wiki/Gap-closing-with-PBJelly)
+* [Using short reads to correct long reads with ECtools](https://github.com/sylvietesson/Tutorials/wiki/ECtools-correction-and-subsequent-Celera-Assembly)
+* [Using short reads to correct long reads with LSC](https://github.com/sylvietesson/Tutorials/wiki/LSC-correction-and-subsequent-Celera-Assembly)
+* [Using short reads to correct long reads with PacBioToCA](https://github.com/sylvietesson/Tutorials/wiki/PacbioToCA-tools-and-subsequent-Celera-Assembly)
+* [correct uncorrected ECtools reads with LSC] (https://github.com/sylvietesson/Tutorials/wiki/Run-LSC-correction-from-uncorrected-ECtools-long-reads)
