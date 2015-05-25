@@ -8,6 +8,10 @@
 
 * [bash:-qmb8.sh: No such file or directory](https://github.com/mtop/albiorix/wiki/bash:-qmb8.sh:-No-such-file-or-directory)
 
+### mafft
+
+* [/usr/local/bin/mafft: line 808: /dev/stderr: Permission denied](https://github.com/mtop/albiorix/wiki/mafft)
+
 ### Python
 
 * [Your Python version is 2.6, but this program requires Python-2.7](https://github.com/mtop/albiorix/wiki/Your-Python-version-is-2.6,-but-this-program-requires-Python-2.7)
