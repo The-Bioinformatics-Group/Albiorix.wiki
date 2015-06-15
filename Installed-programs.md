@@ -11,6 +11,7 @@ Programs are generally installed in /usr/local/bin. Below is a list of some of t
 
 ### Misc.
 * [bugreport](https://github.com/mtop/albiorix/wiki/bugreport)
+* [CROP](https://github.com/mtop/albiorix/wiki/CROP)
 * [fastStructure](https://github.com/mtop/albiorix/wiki/FastStructure)
 * [LSC](https://github.com/mtop/albiorix/wiki/LSC)
 * [mafft](https://github.com/mtop/albiorix/wiki/mafft)
