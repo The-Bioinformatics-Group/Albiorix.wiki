@@ -35,4 +35,4 @@ If it still doesn't work, you could try to add the following line to the ~/.bash
 
     alias perl='/usr/local/opt/perl/bin/perl'
 
-This line will specify what version of Perl that will be used.
+This line will specify the version of Perl that will be used.
