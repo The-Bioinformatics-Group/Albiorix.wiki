@@ -8,6 +8,7 @@ Programs are generally installed in /usr/local/bin. Below is a list of some of t
 * [BEAST](https://github.com/mtop/albiorix/wiki/BEAST)
 * [DISSECT](https://github.com/mtop/albiorix/wiki/DISSECT-in-BEAST1)
 * [MrBayes](https://github.com/mtop/albiorix/wiki/MrBayes)
+* [PhyloPhlAn](https://github.com/alvaralmstedt/Tutorials/wiki/PhyloPhlAn)
 
 ### Misc.
 * [bugreport](https://github.com/mtop/albiorix/wiki/bugreport)
