@@ -1,4 +1,4 @@
-Programs are generally installed in /usr/local/bin. Below is a list of some of the most used programs and some information that may be useful when running them.
+Programs are generally installed in /usr/local/bin. Below are links to information about some of these programs.
 
 ### Assembly
 * [CLC-AssemblyCell](https://github.com/mtop/albiorix/wiki/CLC-AssemblyCell)
