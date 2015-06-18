@@ -1,5 +1,7 @@
 ### Command(s):
 * run_pipeline.pl
+* run_anything.pl
+* start_tassel.pl
 
 ### Installed in:
 * /usr/local/bin/tassel3-standalone
