@@ -17,6 +17,7 @@ Programs are generally installed in /usr/local/bin. Below is a list of some of t
 * [fastStructure](https://github.com/mtop/albiorix/wiki/FastStructure)
 * [LSC](https://github.com/mtop/albiorix/wiki/LSC)
 * [mafft](https://github.com/mtop/albiorix/wiki/mafft)
+* [PBJelly](https://github.com/alvaralmstedt/Tutorials/wiki/PBJelly)
 * [Prokka](https://github.com/mtop/albiorix/wiki/Prokka)
 * [RADtools](https://github.com/mtop/albiorix/wiki/RADtools)
-* [PBJelly](https://github.com/alvaralmstedt/Tutorials/wiki/PBJelly)
+* [Tassel](https://github.com/mtop/albiorix/wiki/tassel)
