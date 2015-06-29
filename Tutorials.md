@@ -8,3 +8,4 @@
 * [Using short reads to correct long reads with PacBioToCA](https://github.com/sylvietesson/Tutorials/wiki/PacbioToCA-tools-and-subsequent-Celera-Assembly)
 * [correct uncorrected ECtools reads with LSC] (https://github.com/sylvietesson/Tutorials/wiki/Run-LSC-correction-from-uncorrected-ECtools-long-reads)
 * [Separating mapped and unmapped reads from libraries](https://github.com/alvaralmstedt/Tutorials/wiki/Separating-mapped-and-unmapped-reads-from-libraries)
+* [Creating bacterial phylogenetic trees with PhyloPhlAn](https://github.com/alvaralmstedt/Tutorials/wiki/Creating-bacterial-phylogenetic-trees-with-PhyloPhlAn)
