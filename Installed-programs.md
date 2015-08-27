@@ -11,6 +11,7 @@ Programs are generally installed in /usr/local/bin. Below are links to informati
 * [PhyloPhlAn](https://github.com/alvaralmstedt/Tutorials/wiki/PhyloPhlAn)
 
 ### Misc.
+* [bamtools](https://github.com/mtop/albiorix/wiki/bamtools)
 * [bugreport](https://github.com/mtop/albiorix/wiki/bugreport)
 * [bwa](https://github.com/mtop/albiorix/wiki/bwa)
 * [CROP](https://github.com/mtop/albiorix/wiki/CROP)
