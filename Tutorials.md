@@ -11,7 +11,10 @@
 * [correct uncorrected ECtools reads with LSC] (https://github.com/sylvietesson/Tutorials/wiki/Run-LSC-correction-from-uncorrected-ECtools-long-reads)
 
 
-### Misc.
+### Misc. programs
 * [Tobias UCE tutorial](https://github.com/tobiashofmann88/UCE-data-management/wiki)
 * [Using SpeciesGeoCoder](https://github.com/mtop/speciesgeocoder/wiki/Tutorials)
 * [Creating bacterial phylogenetic trees with PhyloPhlAn](https://github.com/alvaralmstedt/Tutorials/wiki/Creating-bacterial-phylogenetic-trees-with-PhyloPhlAn)
+
+### Best practices
+* [Starting a new bioinformatics project]
