@@ -1,9 +1,9 @@
-# Mapping
+### Mapping
 * [Mapping with bowtie2](https://github.com/alvaralmstedt/Tutorials/wiki/Bowtie2-mapping)
 * [Calculate Coverage from BAM file](https://github.com/local-minimum/bioinformatics-notes/wiki/Calulate-coverage)
 * [Separating mapped and unmapped reads from libraries](https://github.com/alvaralmstedt/Tutorials/wiki/Separating-mapped-and-unmapped-reads-from-libraries)
 
-# PacBio SMRT data 
+### PacBio SMRT data 
 * [Using PBJelly to gap-close scaffolds](https://github.com/alvaralmstedt/Tutorials/wiki/Gap-closing-with-PBJelly)
 * [Using short reads to correct long reads with ECtools](https://github.com/sylvietesson/Tutorials/wiki/ECtools-correction-and-subsequent-Celera-Assembly)
 * [Using short reads to correct long reads with LSC](https://github.com/sylvietesson/Tutorials/wiki/LSC-correction-and-subsequent-Celera-Assembly)
@@ -11,7 +11,7 @@
 * [correct uncorrected ECtools reads with LSC] (https://github.com/sylvietesson/Tutorials/wiki/Run-LSC-correction-from-uncorrected-ECtools-long-reads)
 
 
-# Misc.
+### Misc.
 * [Tobias UCE tutorial](https://github.com/tobiashofmann88/UCE-data-management/wiki)
 * [Using SpeciesGeoCoder](https://github.com/mtop/speciesgeocoder/wiki/Tutorials)
 * [Creating bacterial phylogenetic trees with PhyloPhlAn](https://github.com/alvaralmstedt/Tutorials/wiki/Creating-bacterial-phylogenetic-trees-with-PhyloPhlAn)
