@@ -1,7 +1,7 @@
 # [Work in progress]
 
 ## Why this page
-Starting a new bioinformatics project is easy and fun. However, managing the files and sharing the results with your colleges can be challenging and archiving a finished project can be total nightmare. It's therefore useful to adopt some best practices early in once career. This tutorial presents a method for setting up a new bioinformatics project that is well documented, version controlled and well structured using [git](https://git-scm.com/), [github](https://github.com/) and files with [markdown](https://help.github.com/articles/markdown-basics/) formatted syntax. 
+Starting a new bioinformatics project is easy and fun. However, managing the files and sharing the results with your colleges can be challenging and archiving a finished project can be total nightmare. It's therefore useful to adopt some data management best practices early in once career. This tutorial presents a method for setting up a new bioinformatics project that is well documented, version controlled and well structured using [git](https://git-scm.com/), [github](https://github.com/) and files with [markdown](https://help.github.com/articles/markdown-basics/) formatted syntax. 
 
 ## For the inpatient
 1. Create a git repository on [github.com](https://github.com/)
