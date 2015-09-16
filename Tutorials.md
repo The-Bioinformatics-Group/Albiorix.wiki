@@ -17,5 +17,5 @@
 * [Creating bacterial phylogenetic trees with PhyloPhlAn](https://github.com/alvaralmstedt/Tutorials/wiki/Creating-bacterial-phylogenetic-trees-with-PhyloPhlAn)
 
 ### Best practices
-* [Starting a new bioinformatics project]
+* [Starting a new bioinformatics project](https://github.com/mtop/albiorix/wiki/Starting-a-new-bioinformatics-project/)
 * [Move files](https://github.com/mtop/albiorix/wiki/Move-files)
