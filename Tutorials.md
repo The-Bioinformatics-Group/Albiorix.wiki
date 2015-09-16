@@ -18,3 +18,4 @@
 
 ### Best practices
 * [Starting a new bioinformatics project]
+* [Move files](https://github.com/mtop/albiorix/wiki/Move-files)
