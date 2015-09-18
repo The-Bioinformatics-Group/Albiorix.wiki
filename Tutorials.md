@@ -19,6 +19,3 @@
 ### Best practices
 * [Starting a new bioinformatics project](https://github.com/mtop/albiorix/wiki/Starting-a-new-bioinformatics-project/)
 * [Move files](https://github.com/mtop/albiorix/wiki/Move-files)
-
-### Tips and tricks
-* [Bash]
