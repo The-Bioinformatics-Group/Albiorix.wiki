@@ -14,7 +14,7 @@
 
 ### Python
 
-* [Your Python version is 2.6, but this program requires Python-2.7](https://github.com/mtop/albiorix/wiki/Your-Python-version-is-2.6,-but-this-program-requires-Python-2.7)
+* [Your Python version is 2.6, but this program requires 2.7](https://github.com/mtop/albiorix/wiki/Your-Python-version-is-2.6,-but-this-program-requires-Python-2.7)
 
 ### SGE
 
