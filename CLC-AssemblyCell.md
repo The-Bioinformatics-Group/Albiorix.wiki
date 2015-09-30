@@ -26,7 +26,8 @@
 * clc_unpaired_reads
 
 ### Installed in:
-/state/partition3/CLC-AssemblyCell/clc-assembly-cell-* on "node0"
+/state/partition3/CLC-AssemblyCell/clc-assembly-cell-* on "node0".
+The latest installed version (2015-09-30) is /state/partition3/CLC-AssemblyCell/clc-assembly-cell-4.3.0-linux_64
 
 ### Notes:
 High on disk I/O. Therefore, move your data to one of the directories in /state/partition* on node0 before you run an analysis.
