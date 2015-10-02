@@ -8,6 +8,10 @@
 
 * [bash:-qmb8.sh: No such file or directory](https://github.com/mtop/albiorix/wiki/bash:-qmb8.sh:-No-such-file-or-directory)
 
+### git
+
+* [Blocked access to SSH keys created by some third-party applications](https://github.com/mtop/albiorix/wiki/blocked-access-to-SSH-keys-created-by-some-third-party-applications)
+
 ### mafft
 
 * [/usr/local/bin/mafft: line 808: /dev/stderr: Permission denied](https://github.com/mtop/albiorix/wiki/mafft)
