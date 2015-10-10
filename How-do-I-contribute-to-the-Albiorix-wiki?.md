@@ -1,4 +1,4 @@
-So, you have just figured out how to get a particular analysis to work, and you now know something the rest of us don't. Great, let's share it with everyone in a way you get credit for your work.
+So, you have just figured out how to get a particular analysis to work, and you now know something the rest of us don't. Great, let's share it with everyone in a way that you get credit for your work.
 
 1. Go to the [Github login page](https://github.com/), and create an account, if you have not already done so.
 1. Create a new repository by clicking the green button labeled "+ New Repository". A good name for your new repository could be e.g. "Tutorials", but you can call it anything you like.
