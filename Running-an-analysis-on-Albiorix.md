@@ -5,7 +5,7 @@ Programs started on the login node of Albiorix can run for 10 minutes and are th
 * Write your own SGE script
 
 
-## qlogin
+### qlogin
 This command will give you an interactive session which means that you will be logged on to a shell on one of the compute nodes. You can then start your analysis by typing in the commands you want to run. 
 
 ```bash
