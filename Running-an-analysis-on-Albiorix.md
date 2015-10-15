@@ -55,7 +55,7 @@ mafft --thread 4 seq.fst > seq.aligned.fst
 Note that the instruction `#$ -pe mpich 4` will tell SGE to reserve four CPU cores for this analysis but we also have to instruct `mafft` to use these cores, and that is done with the `--thread 4` option. Hence, only requesting several cores from SGE will not make the program you are running use these resources. Similarly, not requesting additional CPU cores but still instruct your program to use more then one CPU can have troublesome side effects.
 
 # More advanced usage
-Running the analysis like in the example above will create some additional output files in the corrent working directory:
+Running the analysis like in the example above will create some additional output files in the current working directory:
 
 ```bash
 [mtop@albiorix sge]$ ls -l
