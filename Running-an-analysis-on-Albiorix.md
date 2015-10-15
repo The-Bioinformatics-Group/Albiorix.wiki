@@ -38,7 +38,7 @@ mafft seq.fst > seq.aligned.fst
 Rows starting with "#$" are instructions to SGE and the example above instructs the queue system to run the analysis in the "current working directory" (`-cwd`) and to use the shell Bash to interpret the rest of the commands in the script (`-S /bin/bash`). The last line contains the command to run on the compute node (`mafft...`). This script can then be submitted to the queue system with the following command:
 
 ```bash
-[mtop@albiorix ~]$ qsub mafft_analysis.sh
+[mtop@albiorix ~]$ qsub mafft_analysis.sge
 ```
 
 Two additional SGE instructions are also good to know about; `-q` for selecting which queue (and compute node) to send the analysis to, and `-pe mpich` for specifying how many CPU to use. We can now extend the SGE script in the previous example like this:
@@ -60,20 +60,20 @@ Running the analysis like in the example above will create some additional outpu
 ```bash
 [mtop@albiorix sge]$ ls -l
 total 104
--rw-r--r-- 1 mtop diatom    84 Oct 11 13:12 mafft_analysis.sh
--rw-r--r-- 1 mtop diatom  2443 Oct 11 13:12 mafft_analysis.sh.e16244
--rw-r--r-- 1 mtop diatom  1930 Oct 11 13:12 mafft_analysis.sh.o16244
--rw-r--r-- 1 mtop diatom     0 Oct 11 13:12 mafft_analysis.sh.pe16244
--rw-r--r-- 1 mtop diatom   133 Oct 11 13:12 mafft_analysis.sh.po16244
+-rw-r--r-- 1 mtop diatom    84 Oct 11 13:12 mafft_analysis.sge
+-rw-r--r-- 1 mtop diatom  2443 Oct 11 13:12 mafft_analysis.sge.e16244
+-rw-r--r-- 1 mtop diatom  1930 Oct 11 13:12 mafft_analysis.sge.o16244
+-rw-r--r-- 1 mtop diatom     0 Oct 11 13:12 mafft_analysis.sge.pe16244
+-rw-r--r-- 1 mtop diatom   133 Oct 11 13:12 mafft_analysis.sge.po16244
 -rw-r--r-- 1 mtop diatom 53375 Oct 11 13:12 seq.aligned.fst
 -rw-r--r-- 1 mtop diatom 24648 Oct 11 13:10 seq.fst
 [mtop@albiorix sge]$ 
 ````
 
-The number `16244` refers to the SGE job number that is also reported by the command `qstat` while the analysis is still running. The file `mafft_analysis.sh.e16244` contains the standard error stream (STDERR) and `mafft_analysis.sh.o16244` contains the standard out stream (STDOUT) from `mafft`. The files *.pe16244 and *.po16244 contains the same streams from the parallel environment (remember `#$ -pe mpich 4`) of SGE. These streams can be redirected to other files or automatically discarded by sending them to `/dev/null`. The example file now looks like this:
+The number `16244` refers to the SGE job number that is also reported by the command `qstat` while the analysis is still running. The file `mafft_analysis.sge.e16244` contains the standard error stream (STDERR) and `mafft_analysis.sge.o16244` contains the standard out stream (STDOUT) from `mafft`. The files *.pe16244 and *.po16244 contains the same streams from the parallel environment (remember `#$ -pe mpich 4`) of SGE. These streams can be redirected to other files or automatically discarded by sending them to `/dev/null`. The example file now looks like this:
 
 ```bash
-[mtop@albiorix sge]$ cat mafft_analysis.sh
+[mtop@albiorix sge]$ cat mafft_analysis.sge
 #$ -cwd
 #$ -q node0
 #$ -pe mpich 4
