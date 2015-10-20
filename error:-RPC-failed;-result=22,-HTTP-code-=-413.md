@@ -12,7 +12,7 @@ error: failed to push some refs to 'git@gitlab.com:The-Bioinformatics-Group/Poma
 matsto@dna:/data01/Pomatoschistus_minutus_genome_project$
 ```
 
-I thought this was due to some large files being accidentally committed to the repository that made the ssh server time out. These files where first removed from the repository (but not the working area).
+I suspect that some large files that had accidentally been committed to the repository made the ssh server time out. These files where first removed from the repository (but not the working area).
 
 ```bash
 matsto@dna:/data01/Pomatoschistus_minutus_genome_project$ git rm --cached <LARGE FILE>
