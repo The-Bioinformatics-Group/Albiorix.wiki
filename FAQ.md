@@ -13,6 +13,7 @@
 ### git
 
 * [Blocked access to SSH keys created by some third-party applications](https://github.com/mtop/albiorix/wiki/blocked-access-to-SSH-keys-created-by-some-third-party-applications)
+* [error: RPC failed; result=22, HTTP code = 413](https://github.com/The-Bioinformatics-Group/albiorix/wiki/error:-RPC-failed;-result=22,-HTTP-code-=-413)
 
 ### mafft
 
