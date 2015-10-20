@@ -1,4 +1,4 @@
-The following error message occurred when I was pushing my local commits to Gitlab.com:
+The following error message occurred when I was pushing a local repository to Gitlab.com:
 
 ```bash
 matsto@dna:/data01/Pomatoschistus_minutus_genome_project$ git push
