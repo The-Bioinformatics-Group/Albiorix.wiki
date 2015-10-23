@@ -2,7 +2,7 @@
 * Trinity
 * Trinity.pl
 
-(These two commands point to the same version of Trinity)
+(These two commands will both start the latest installed version of Trinity)
 
 ### Installed in:
 * /usr/local/bin/trinityrnaseq-2.1.1 (latest installed version)
