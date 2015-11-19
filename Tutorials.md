@@ -19,3 +19,6 @@
 ### Best practices
 * [Starting a new bioinformatics project](https://github.com/mtop/albiorix/wiki/Starting-a-new-bioinformatics-project/)
 * [Move files](https://github.com/mtop/albiorix/wiki/Move-files)
+
+### Transcriptome Quality-Evaluation
+* [A simple Transrate tutorial](https://github.com/mathiasbio/Tutorials/wiki/Transrate---De-novo-Transcriptome-Evaluation)
