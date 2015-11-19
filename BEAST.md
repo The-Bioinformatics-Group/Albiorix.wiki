@@ -4,6 +4,7 @@
 * beast2.sh
 * beast_2.1.3.sh
 * beast_2.3.0.sh
+* beast_2.3.1.sh
 
 ### Installed in:
 * /usr/local/bin/
