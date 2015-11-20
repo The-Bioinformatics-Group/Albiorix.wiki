@@ -4,6 +4,7 @@ Programs are generally installed in /usr/local/bin. Below are links to informati
 * [CLC-AssemblyCell](https://github.com/mtop/albiorix/wiki/CLC-AssemblyCell)
 * [SGA](https://github.com/mtop/albiorix/wiki/SGA)
 * [Trinity](https://github.com/mtop/albiorix/wiki/Trinity)
+* [Bridger](https://github.com/alvaralmstedt/Tutorials/wiki/Bridger)
 
 ### Phylogeny
 * [BEAST](https://github.com/mtop/albiorix/wiki/BEAST)
