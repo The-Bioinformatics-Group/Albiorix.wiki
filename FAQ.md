@@ -1,6 +1,7 @@
 ## Miscellaneous questions
 * [How do I contribute to the Albiorix wiki?](https://github.com/mtop/albiorix/wiki/How-do-I-contribute-to-the-Albiorix-wiki%3F) 
 * [Running an analysis on Albiorix](https://github.com/The-Bioinformatics-Group/albiorix/wiki/Running-an-analysis-on-Albiorix)
+* [How do I install additional packaged in BEAST2?](https://github.com/The-Bioinformatics-Group/albiorix/wiki/HOWTO-install-BEAST2-packages)
 
 
 ## Error messages
