@@ -18,7 +18,6 @@
 
 ### Best practices
 * [Starting a new bioinformatics project](https://github.com/mtop/albiorix/wiki/Starting-a-new-bioinformatics-project/)
-* [Move files](https://github.com/mtop/albiorix/wiki/Move-files)
-
+* [Downloading and storing data on Albiorix](https://github.com/The-Bioinformatics-Group/albiorix/wiki/Download-and-store-data-on-Albiorix)
 ### Transcriptome Quality-Evaluation
 * [A simple Transrate tutorial](https://github.com/mathiasbio/Tutorials/wiki/Transrate---De-novo-Transcriptome-Evaluation)
