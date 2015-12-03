@@ -17,7 +17,7 @@ It is important that you keep at least one copy of your raw data files in safe s
 ### Storing data on the compute nodes
 
 ### Different data sources 
-1KP Transcriptome
+1KP Transcriptome;
 UF Research Computing Research Collaboration Data Server (https://bio.rc.ufl.edu/);
 CURL;
 Putty;
