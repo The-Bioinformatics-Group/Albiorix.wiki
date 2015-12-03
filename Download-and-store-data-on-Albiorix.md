@@ -18,8 +18,8 @@ It is important that you keep at least one copy of your raw data files in safe s
 
 ### Different data sources 
 1KP Transcriptome
-UF Research Computing Research Collaboration Data Server (https://bio.rc.ufl.edu/)
-CURL
-Putty
+UF Research Computing Research Collaboration Data Server (https://bio.rc.ufl.edu/);
+CURL;
+Putty;
 Wget, rsync, Filezilla, Winscp (Mats slides)
 ## Software used for downloading data
