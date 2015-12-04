@@ -17,6 +17,7 @@
 * [Creating bacterial phylogenetic trees with PhyloPhlAn](https://github.com/alvaralmstedt/Tutorials/wiki/Creating-bacterial-phylogenetic-trees-with-PhyloPhlAn)
 
 ### Best practices
+* [Check your downloads with md5sum](https://github.com/The-Bioinformatics-Group/albiorix/wiki/Check-your-downloads-with-md5sum)
 * [Starting a new bioinformatics project](https://github.com/mtop/albiorix/wiki/Starting-a-new-bioinformatics-project/)
 * [Downloading and storing data on Albiorix](https://github.com/The-Bioinformatics-Group/albiorix/wiki/Download-and-store-data-on-Albiorix)
 
