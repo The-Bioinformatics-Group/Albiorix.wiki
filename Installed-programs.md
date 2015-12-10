@@ -23,5 +23,6 @@ Programs are generally installed in /usr/local/bin. Below are links to informati
 * [PBJelly](https://github.com/alvaralmstedt/Tutorials/wiki/PBJelly)
 * [Prokka](https://github.com/mtop/albiorix/wiki/Prokka)
 * [RADtools](https://github.com/mtop/albiorix/wiki/RADtools)
+* [Structure](https://github.com/The-Bioinformatics-Group/albiorix/wiki/Structure)
 * [Tassel](https://github.com/mtop/albiorix/wiki/tassel)
 * [Transrate](https://github.com/The-Bioinformatics-Group/albiorix/wiki/Transrate)
