@@ -2,6 +2,7 @@
 * [Mapping with bowtie2](https://github.com/alvaralmstedt/Tutorials/wiki/Bowtie2-mapping)
 * [Calculate Coverage from BAM file](https://github.com/local-minimum/bioinformatics-notes/wiki/Calulate-coverage)
 * [Separating mapped and unmapped reads from libraries](https://github.com/alvaralmstedt/Tutorials/wiki/Separating-mapped-and-unmapped-reads-from-libraries)
+* [From exonerate to igv: A story about GFF](https://github.com/alvaralmstedt/Tutorials/wiki/From-exonerate-to-igv:-A-story-about-GFF)
 
 ### PacBio SMRT data 
 * [Using PBJelly to gap-close scaffolds](https://github.com/alvaralmstedt/Tutorials/wiki/Gap-closing-with-PBJelly)
