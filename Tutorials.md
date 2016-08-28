@@ -1,3 +1,8 @@
+# Note:
+This page has been discontinued. Please see [this page](https://github.com/The-Bioinformatics-Group/Albiorix/wiki) instead.
+
+
+
 ### Mapping
 * [Mapping with bowtie2](https://github.com/alvaralmstedt/Tutorials/wiki/Bowtie2-mapping)
 * [Calculate Coverage from BAM file](https://github.com/local-minimum/bioinformatics-notes/wiki/Calulate-coverage)
