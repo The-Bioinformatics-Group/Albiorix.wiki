@@ -55,6 +55,7 @@ This wiki contains information about the Albiorix computer cluster and is intend
 * [Calculate Coverage from BAM file](https://github.com/local-minimum/bioinformatics-notes/wiki/Calulate-coverage)
 * [Separating mapped and unmapped reads from libraries](https://github.com/alvaralmstedt/Tutorials/wiki/Separating-mapped-and-unmapped-reads-from-libraries)
 * [From exonerate to igv: A story about GFF](https://github.com/alvaralmstedt/Tutorials/wiki/From-exonerate-to-igv:-A-story-about-GFF)
+* [Separating mapped and unmapped reads](https://github.com/alvaralmstedt/Tutorials/wiki/Separating-mapped-and-unmapped-reads-from-libraries)
 
 ### PacBio SMRT data 
 * [Using PBJelly to gap-close scaffolds](https://github.com/alvaralmstedt/Tutorials/wiki/Gap-closing-with-PBJelly)
@@ -64,7 +65,7 @@ This wiki contains information about the Albiorix computer cluster and is intend
 * [correct uncorrected ECtools reads with LSC] (https://github.com/sylvietesson/Tutorials/wiki/Run-LSC-correction-from-uncorrected-ECtools-long-reads)
 
 
-### Misc. programs
+### Miscellaneous programs
 * [How to convert your BLAST results into a gff file](https://github.com/alvaralmstedt/Tutorials/wiki/How-to-convert-your-BLAST-results-into-a-gff-file.)
 * [Tobias UCE tutorial](https://github.com/tobiashofmann88/UCE-data-management/wiki)
 * [Using SpeciesGeoCoder](https://github.com/mtop/speciesgeocoder/wiki/Tutorials)
@@ -96,7 +97,7 @@ Programs are generally installed in /usr/local/packages. Below are links to info
 * [MrBayes](https://github.com/mtop/albiorix/wiki/MrBayes)
 * [PhyloPhlAn](https://github.com/alvaralmstedt/Tutorials/wiki/PhyloPhlAn)
 
-### Misc.
+### Miscellaneous
 * [bamtools](https://github.com/mtop/albiorix/wiki/bamtools)
 * [bugreport](https://github.com/mtop/albiorix/wiki/bugreport)
 * [bwa](https://github.com/mtop/albiorix/wiki/bwa)
