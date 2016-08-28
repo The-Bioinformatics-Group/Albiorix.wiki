@@ -81,7 +81,7 @@ This wiki contains information about the Albiorix computer cluster and is intend
 
 # Installed programs
 
-Programs are generally installed in /usr/local/bin. Below are links to information about some of these programs.
+Programs are generally installed in /usr/local/packages. Below are links to information about some of these programs.
 
 ### Assembly
 * [CLC-AssemblyCell](https://github.com/mtop/albiorix/wiki/CLC-AssemblyCell)
