@@ -65,6 +65,7 @@ This wiki contains information about the Albiorix computer cluster and is intend
 
 
 ### Misc. programs
+* [How to convert your BLAST results into a gff file](https://github.com/alvaralmstedt/Tutorials/wiki/How-to-convert-your-BLAST-results-into-a-gff-file.)
 * [Tobias UCE tutorial](https://github.com/tobiashofmann88/UCE-data-management/wiki)
 * [Using SpeciesGeoCoder](https://github.com/mtop/speciesgeocoder/wiki/Tutorials)
 * [Creating bacterial phylogenetic trees with PhyloPhlAn](https://github.com/alvaralmstedt/Tutorials/wiki/Creating-bacterial-phylogenetic-trees-with-PhyloPhlAn)
