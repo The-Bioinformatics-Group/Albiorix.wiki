@@ -1,6 +1,6 @@
 # Welcome to the Albiorix wiki!
 
-This wiki contains information about the Albiorix computer cluster and is intended as a help for its users. Want to contribute? Please go ahead and add content.
+These pages contains information about the Albiorix computer cluster and are intended as a help for users of the system. Want to contribute? Please go ahead and add content.
 
 # FAQ
 
