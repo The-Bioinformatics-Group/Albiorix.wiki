@@ -15,7 +15,7 @@ These scripts are used to submit [BEAST](http://beast.bio.ed.ac.uk/) and [BEAST2
 
 To run the program use the following command:
 
-bash````
+```bash
 [mtop@albiorix ~]$ beast.sh <NAME_OF_XML_FILE>
 ```
 qbeast.sh starts a non-interactive analyses that don't send any output to your screen.
