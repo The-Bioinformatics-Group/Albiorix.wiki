@@ -50,6 +50,9 @@ These pages contains information about the Albiorix computer cluster and are int
 
 # Tutorials
 
+### SGE
+* [Launch multiple jobs](https://gist.github.com/hmoral/ba959770474719eb52df73cb7e219c6e)
+
 ### Mapping
 * [Mapping with bowtie2](https://github.com/alvaralmstedt/Tutorials/wiki/Bowtie2-mapping)
 * [Calculate Coverage from BAM file](https://github.com/local-minimum/bioinformatics-notes/wiki/Calulate-coverage)
