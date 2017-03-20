@@ -84,5 +84,15 @@ The number `16244` refers to the SGE job number that is also reported by the com
 mafft seq.fst > seq.aligned.fst
 ```
 
+## Change already submitted jobs
+
+The `qalter` command can be used to change already submitted jobs, based on the job ID. For instance, to change the node for submission for the job with the ID 17645:
+
+```bash
+qalter -q high_mem 17645
+```
+
+See `qalter -h` for details.
+
  
 
