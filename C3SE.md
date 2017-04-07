@@ -1,8 +1,7 @@
-Chalmers Centre for Computational Science Engineering (C3SE) is one of six centers in the Swedish National Infrastructure for Computing (SNIC). National computational infrastructures (Clusters, data storage services etc.) are organised under SNIC and C3SE is the node located in Gothenburg. 
+Chalmers Centre for Computational Science Engineering [(C3SE)](http://www.c3se.chalmers.se/index.php/Main_Page) is one of six centers in the Swedish National Infrastructure for Computing [(SNIC)](http://www.snic.vr.se/). National computational infrastructures (Clusters, data storage services etc.) are organised under SNIC and C3SE is the node located in Gothenburg. 
 
-Any user of te Swedish national computer resources first have to register at the SNIC User and Project Repository ((SUPR).
+Any user of SNIC resources first have to register at the SNIC User and Project Repository [(SUPR)](https://supr.snic.se/) and from there apply for access to computer resources at the different centers.
 
-Projects and user accounts on all SNIC resources are managed by SUPR 
 
 Join SUPR
 Join/apply for a project here https://supr.snic.se
