@@ -3,7 +3,8 @@ Chalmers Centre for Computational Science Engineering [(C3SE)](http://www.c3se.c
 Any user of SNIC resources first have to register at the SNIC User and Project Repository [(SUPR)](https://supr.snic.se/) and from there apply for access to computer resources at the different centers.
 
 
-1. Join SUPR [here.](https://supr.snic.se/){:target="_blank"}
+1. Join SUPR <a href="https://supr.snic.se/" target="_blank">here</a>.
+
 Join/apply for a project here https://supr.snic.se
 Approve the user agreement here https://supr.snic.se/person/
 Send a "account request" for the cluster you wish to use here https://supr.snic.se/account/
