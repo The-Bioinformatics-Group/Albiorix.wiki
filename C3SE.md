@@ -8,9 +8,10 @@ Any user of SNIC resources first have to register at the SNIC User and Project R
 1. After login in, you can search for the project to join [here](https://supr.snic.se/project/), and then click the 'Request' button.
 1. Finally, approve the user agreement [here](https://supr.snic.se/person/)
 
-## Get a Chalmers ID (CID)
+The C3SE support team will then set you up with a Chalmers ID (CID) that will be your user name on the Chalmers resources you will access.
 
 ## Log on to Hebbe or Glen
+C3SE currently consists of two computer cluster systems. [Hebbe](http://www.c3se.chalmers.se/index.php/Hebbe); that is available for national and local users, and [Glenn](http://www.c3se.chalmers.se/index.php/Glenn) for local users.
 If you are not directly connected to the Chalmers local network you first have to connect to one of the Chalmers ssh-remote servers remote1X.chalmers.se (where X is a number in the range 1-3).
 
 ```bash
