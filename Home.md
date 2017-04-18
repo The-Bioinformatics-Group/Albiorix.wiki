@@ -65,7 +65,7 @@ These pages contains information about the Albiorix computer cluster and are int
 * [Using short reads to correct long reads with ECtools](https://github.com/sylvietesson/Tutorials/wiki/ECtools-correction-and-subsequent-Celera-Assembly)
 * [Using short reads to correct long reads with LSC](https://github.com/sylvietesson/Tutorials/wiki/LSC-correction-and-subsequent-Celera-Assembly)
 * [Using short reads to correct long reads with PacBioToCA](https://github.com/sylvietesson/Tutorials/wiki/PacbioToCA-tools-and-subsequent-Celera-Assembly)
-* [correct uncorrected ECtools reads with LSC] (https://github.com/sylvietesson/Tutorials/wiki/Run-LSC-correction-from-uncorrected-ECtools-long-reads)
+* [correct uncorrected ECtools reads with LSC](https://github.com/sylvietesson/Tutorials/wiki/Run-LSC-correction-from-uncorrected-ECtools-long-reads)
 
 
 ### Miscellaneous programs
