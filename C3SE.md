@@ -18,7 +18,7 @@ If you are not directly connected to the Chalmers local network you first have t
 ssh CID@remote12.chalmers.se
 ````
 
-Type 'yes' when asked if you trust the remote server, followed by your CID password:
+Exchange `CID` with the username you have been provided with from the C3SE support team. Type 'yes' when asked if you trust the remote server, followed by your CID password:
 
 ```bash
 The authenticity of host 'remote12.chalmers.se (129.16.29.51)' can't be established.
@@ -27,8 +27,11 @@ Are you sure you want to continue connecting (yes/no)? yes
 Warning: Permanently added 'remote12.chalmers.se,129.16.29.51' (RSA) to the list of known hosts.
 CID@remote12.chalmers.se's password:
 ```
+Next step is to login to one of the clusters `hebbe` or `glenn`.
 
-
+```
+ssh CID@hebbe.c3se.chalmers.se 
+```
 
 
 
