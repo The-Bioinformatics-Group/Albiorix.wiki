@@ -73,6 +73,7 @@ These pages contains information about the Albiorix computer cluster and are int
 * [Tobias UCE tutorial](https://github.com/tobiashofmann88/UCE-data-management/wiki)
 * [Using SpeciesGeoCoder](https://github.com/mtop/speciesgeocoder/wiki/Tutorials)
 * [Creating bacterial phylogenetic trees with PhyloPhlAn](https://github.com/alvaralmstedt/Tutorials/wiki/Creating-bacterial-phylogenetic-trees-with-PhyloPhlAn)
+* [How to run LogCombiner in Albiorix]()
 
 ### Best practices
 * [Check your downloads with md5sum](https://github.com/The-Bioinformatics-Group/albiorix/wiki/Check-your-downloads-with-md5sum)
