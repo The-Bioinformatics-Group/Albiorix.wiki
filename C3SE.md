@@ -9,10 +9,11 @@ Any user of SNIC resources first have to register at the SNIC User and Project R
 1. Finally, approve the user agreement [here](https://supr.snic.se/person/)
 
 ## Account Requests
+1. log into SUPR (https://supr.snic.se/)
+2. click on Accounts (menu on the left)
+3. click on Request Account on Hebbe or Request Account on Glenn and follow the instructions 
 
-
-
-The C3SE support team will then set you up with a Chalmers ID (CID) that will be your user name on the Chalmers resources you will access.
+The C3SE support team will then set you up with a Chalmers ID (CID) that will be your user name on the Chalmers resources you will access. This could take a few days.
 
 ## Log on to Hebbe or Glen
 C3SE currently consists of two computer cluster systems. [Hebbe](http://www.c3se.chalmers.se/index.php/Hebbe); that is available for national and local users, and [Glenn](http://www.c3se.chalmers.se/index.php/Glenn) for local users.
