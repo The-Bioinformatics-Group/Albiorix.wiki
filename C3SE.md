@@ -9,9 +9,11 @@ Any user of SNIC resources first have to register at the SNIC User and Project R
 1. Finally, approve the user agreement [here](https://supr.snic.se/person/)
 
 ## Account Requests
-1. log into SUPR (https://supr.snic.se/)
-2. click on **Accounts** (menu on the left)
-3. click on **Request Account on Hebbe** or **Request Account on Glenn** and follow the instructions 
+You don't need to wait until you have been accepted in a project to request an account, but the account will only be approved once you've been accepted in a project and approved the user agreement.
+
+1. Log into SUPR (https://supr.snic.se/)
+2. Click on **Accounts** (menu on the left)
+3. Click on **Request Account on Hebbe** or **Request Account on Glenn** and follow the instructions 
 
 The C3SE support team will then set you up with a Chalmers ID (CID) that will be your user name on the Chalmers resources you will access. This could take a few days.
 
