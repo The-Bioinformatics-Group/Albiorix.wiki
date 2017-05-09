@@ -8,6 +8,10 @@ Any user of SNIC resources first have to register at the SNIC User and Project R
 1. After login in, you can search for the project to join [here](https://supr.snic.se/project/), and then click the 'Request' button.
 1. Finally, approve the user agreement [here](https://supr.snic.se/person/)
 
+## Account Requests
+
+
+
 The C3SE support team will then set you up with a Chalmers ID (CID) that will be your user name on the Chalmers resources you will access.
 
 ## Log on to Hebbe or Glen
