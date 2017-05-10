@@ -45,7 +45,9 @@ ssh CID@hebbe.c3se.chalmers.se
 ```bash
 $ sbatch beast.sh testGTR.xml
 ```
-
+```bash
+$ squeue -u mtop
+``` 
 
 
 
