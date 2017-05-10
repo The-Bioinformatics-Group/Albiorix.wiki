@@ -40,7 +40,11 @@ Next step is to login to one of the clusters `hebbe` or `glenn`.
 ssh CID@hebbe.c3se.chalmers.se 
 ```
 
+# WORK IN PROGRESS
 
+```bash
+$ sbatch beast.sh testGTR.xml
+```
 
 
 
