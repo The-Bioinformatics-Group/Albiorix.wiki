@@ -26,20 +26,20 @@ Follow the steps on the [BioProject submission page](https://submit.ncbi.nlm.nih
 # Step 3 - Register a BioSample
 Follow the steps on the [BioSample submission page](https://submit.ncbi.nlm.nih.gov/subs/biosample/)
 * 1 - Submitter
- * Enter your contact details - name, email address and postal address
+  * Enter your contact details - name, email address and postal address
 * 2 - General Info
- * Specify when you want the project information to be released - immediately or on a specified date
- * Specify whether you intend to upload batch/multiple BioSamples, or a single BioSample
+  * Specify when you want the project information to be released - immediately or on a specified date
+  * Specify whether you intend to upload batch/multiple BioSamples, or a single BioSample
 * 3 - Sample Type
- * Specify the sample type - microbe, model organism, metagenome, human, virus, etc.
+  * Specify the sample type - microbe, model organism, metagenome, human, virus, etc.
 * 4 - Attributes
- * Specify the sample name, organism name, strain, etc., and other attributes related to collection, culturing, etc.
+  * Specify the sample name, organism name, strain, etc., and other attributes related to collection, culturing, etc.
 * 5 - BioProject
- * If the relevant BioProject has already been registered, this BioSample can be assigned to it now
+  * If the relevant BioProject has already been registered, this BioSample can be assigned to it now
 * 6 - Description
- * Specify the project title and public description
+  * Specify the project title and public description
 * 7 - Overview
- * Check details prior to submission
+  * Check details prior to submission
 
 # Step 4 - Preparing data for submission
 **To be added**
