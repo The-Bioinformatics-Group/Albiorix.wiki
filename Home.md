@@ -67,6 +67,9 @@ These pages contains information about the Albiorix computer cluster and are int
 * [Using short reads to correct long reads with PacBioToCA](https://github.com/sylvietesson/Tutorials/wiki/PacbioToCA-tools-and-subsequent-Celera-Assembly)
 * [correct uncorrected ECtools reads with LSC](https://github.com/sylvietesson/Tutorials/wiki/Run-LSC-correction-from-uncorrected-ECtools-long-reads)
 
+### NCBI
+* [Uploading a genome to NCBI](https://github.com/The-Bioinformatics-Group/Albiorix/wiki/Uploading-a-genome-to-NCBI)
+
 
 ### Miscellaneous programs
 * [How to convert your BLAST results into a gff file](https://github.com/alvaralmstedt/Tutorials/wiki/How-to-convert-your-BLAST-results-into-a-gff-file.)
