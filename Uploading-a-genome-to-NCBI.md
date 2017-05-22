@@ -47,37 +47,43 @@ Before anything else, BLAST the genes at the end of each contig, to ensure that 
 ## Fasta file preparation
 * Separate the files, one contig/replicon per fasta, and suffix them as .fsa
 * For chromosomes, use the following definition line format:
- * >SpeGenStr_Chrom [organism=] [strain=] [gcode=11]
+  * `>SpeGenStr_Chrom [organism=] [strain=] [gcode=11]`
 * For plasmids, use the following definition line format:
- * >SpeGenStr_pStr-X [organism=] [strain=] [plasmid-name=pStr-X] [completeness=complete] [topology=circular] [gcode=11] [location=plasmid]
-
-**TIDY UP BELOW THIS LINE**
+  * `>SpeGenStr_pStr-X [organism=] [strain=] [plasmid-name=pStr-X] [completeness=complete] [topology=circular] [gcode=11] [location=plasmid]`
 
 ## Annotation file preparation
- * Separate the GenBank files, one contig/replicon per GenBank
- * Ensure that the header is `>Features SpeGenStr_Chrom/pStr-X`
- * Replace the locus tags with the SpeGenStr alternative using grep
- * Changes to implement based on the [Prokaryotic Genome Annotation Guide](https://www.ncbi.nlm.nih.gov/genbank/genomesubmit_annotation/)
-  * If the product name contains a molecular weight in kDa, BLASTp the sequence and try to find an alternative, e.g. subunit X
-   * Put the original name in a note field
+* Separate the GenBank files, one contig/replicon per GenBank
+* Ensure you are using suitable locus tags, such as the format SpeGenStr; if needed, replace all instances using `sed`
+* Based on the [Prokaryotic Genome Annotation Guide](https://www.ncbi.nlm.nih.gov/genbank/genomesubmit_annotation/), tidy up the GenBank file:
+  * If the product name contains a molecular weight in kDa, BLASTp the sequence and try to find an alternative name, e.g. subunit X
+    * Put the original name in a /note field
   * Greek letters should be in lower-case, except for Delta "in the context of steroid/fatty acid metabolism nomenclature"
-  * Un-capitalise where possible, except with e.g. abbreviations
-   * This can be achieved using grep - `sed -i 's/Word/word/g' filename`
-* If the product name contains a species name, e.g. 'Agrobacterium tumefaciens protein', BLASTp and replace where possible; if not, label as 'hypothetical protein'
-   * Put the original name in a note field
- * Other changes
+  * Un-capitalise product names where possible (there are acceptable exceptions, e.g. abbreviations)
+    * This can be achieved using `sed`: `sed -i 's/Word/word/g' filename`
+  * If the product name contains a species name, e.g. 'Agrobacterium tumefaciens protein', BLASTp the sequence and try to find an alternative name; if not, label as 'hypothetical protein'
+    * Put the original name in a /note field
+* Other changes that should be made:
   * Check for trailing underscores in product names, and remove these
-   * Put the original name in a note field
+    * Put the original name in a /note field
   * Check for names ending with square brackets, and replace these with regular brackets
-  * If possible, if two genes have the same name but different products, if this difference is trivial, the rename one to match the other
+  * If possible, if two genes have the same name but different products, if this difference is trivial, rename one to match the other
   * For the sake of tidiness, consider removing '_1', '_2', etc. from the ends of gene names
-  * If the GenBank is the result of the GenBank_Consensus.py script, remove any notes stating 'From [filename].gbk'
-   * Similarly, remove any inferences stating 'Similar to *.fasta'
-    * Try using the following command after checking '.fasta' with `grep`: `sed -i '/.fasta/d' *.tbl`
+  * If the GenBank was produced using the [GenBank_Consensus.py](https://github.com/MattPinder/MastersProject/blob/master/Scripts/GenBank_Consensus.py) script, remove any /note fields stating 'From [filename].gbk'
+    * Similarly, remove any /inference fields stating 'Similar to *.fasta'
+      * `sed -i '/.fasta/d' *.tbl` will achieve this, but use `grep ".fasta"` first just in case
   * Check the more obscure feature types, like 'ncRNA_class', to ensure they are what they claim to be
- * Once all changes are made, run the files through the GenBank_to_NCBI_tbl.py script, with the identifier GotUniMarDep, and if possible, fix any errors noted
-* Once everything is checked, download a submission template and genome structured comment from the [submission portal](https://submit.ncbi.nlm.nih.gov/templates/)
-and fill in the relevant details
-* Use tbl2asn to check your files
- * path\to\tbl2asn.exe -p path\to\directory -t template_file.sbt -M n -Z discrep -w structured_comment.asm
-* Run through the [consistency checker on the NCBI website](https://www.ncbi.nlm.nih.gov/genomes/frameshifts/frameshifts.cgi)
+
+## Conversion to .sqn format
+* Once all changes are made, run the files through the GenBank_to_NCBI_tbl.py script, with the identifier GotUniMarDep
+* Ensure that the header is `>Features SpeGenStr_Chrom` or `>Features SpeGenStr_pStr-X`
+* Once everything is checked, download both a submission template and genome structured comment from the [submission portal](https://submit.ncbi.nlm.nih.gov/templates/), and fill in the relevant details
+* Use tbl2asn to check your files for errors or inconsistencies, and fix any problems which are mentioned in the discrep or errorsummary.val files generated; if the steps above have been followed, the errors encountered should be minimal
+  * path\to\tbl2asn.exe -p path\to\directory -t template_file.sbt -M n -Z discrep -w structured_comment.asm
+  * Any errors noted as FATAL or ERROR **must** be corrected; those labelled as WARNING can be disregarded if necessary
+  * One common 'error' noted is when deprecated EC numbers have been used; a file will be created by tbl2asn listing the EC number changes made to the resultant .sqn file, and these results can be used to correct your .tbl file if you intend to run tbl2asn again after correcting any errors
+  * Another common error noted in the errorsummary.val output file is WARNING: SEQ_FEAT.CollidingGeneNames; this occurs when multiple genes share the same name, often as a result of the removal of the suffixes '_1', '_2', etc. recommended above; this can be safely disregarded
+* Once a final .sqn file has been generated or each contig, run the .sqn files through the [consistency checker on the NCBI website](https://www.ncbi.nlm.nih.gov/genomes/frameshifts/frameshifts.cgi), which will inform of any problematic sequence overlaps and possible pseudogenes
+  * Any issues highlighted by this checker and not addressed will be brought up by NCBI staff when submitting the genome
+
+# Step 5 - Submitting the assembly and annotation
+**To be completed**
