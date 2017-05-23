@@ -52,7 +52,6 @@ Before anything else, BLAST the genes at the end of each contig, to ensure that 
   * `>SpeGenStr_pStr-X [organism=] [strain=] [plasmid-name=pStr-X] [completeness=complete] [topology=circular] [gcode=11] [location=plasmid]`
 
 ## Annotation file preparation
-* Separate the GenBank files, one contig/replicon per GenBank
 * Ensure you are using suitable locus tags, such as the format SpeGenStr; if needed, replace all instances using `sed`
 * Based on the [Prokaryotic Genome Annotation Guide](https://www.ncbi.nlm.nih.gov/genbank/genomesubmit_annotation/), tidy up the GenBank file:
   * If the product name contains a molecular weight in kDa, BLASTp the sequence and try to find an alternative name, e.g. subunit X
@@ -72,6 +71,7 @@ Before anything else, BLAST the genes at the end of each contig, to ensure that 
     * Similarly, remove any /inference fields stating 'Similar to *.fasta'
       * `sed -i '/.fasta/d' *.tbl` will achieve this, but use `grep ".fasta"` first just in case
   * Check the more obscure feature types, like 'ncRNA_class', to ensure they are what they claim to be
+* When all alterations have been made, separate the GenBank file - one contig/replicon per file
 
 ## Conversion to .sqn format
 * Once all changes are made, run the files through the GenBank_to_NCBI_tbl.py script, with the identifier GotUniMarDep
