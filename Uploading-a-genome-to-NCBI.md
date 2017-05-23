@@ -76,7 +76,7 @@ Before anything else, BLAST the genes at the end of each contig, to ensure that 
 ## Conversion to .sqn format
 * Once all changes are made, run the files through the GenBank_to_NCBI_tbl.py script, with the identifier GotUniMarDep
 * Ensure that the header is `>Features SpeGenStr_Chrom` or `>Features SpeGenStr_pStr-X`
-* Once everything is checked, download both a submission template and genome structured comment from the [submission portal](https://submit.ncbi.nlm.nih.gov/templates/), and fill in the relevant details
+* Once everything is checked, download both a submission template (.sbt file) and genome structured comment (.asm file) from the [submission portal](https://submit.ncbi.nlm.nih.gov/templates/), and fill in the relevant details
 * Use tbl2asn to check your files for errors or inconsistencies, and fix any problems which are mentioned in the discrep or errorsummary.val files generated; if the steps above have been followed, the errors encountered should be minimal
   * path\to\tbl2asn.exe -p path\to\directory -t template_file.sbt -M n -Z discrep -w structured_comment.asm
   * Any errors noted as FATAL or ERROR **must** be corrected; those labelled as WARNING can be disregarded if necessary
