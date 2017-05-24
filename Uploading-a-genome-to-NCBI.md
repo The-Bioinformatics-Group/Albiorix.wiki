@@ -91,7 +91,7 @@ Before anything else, BLAST the genes at the end of each contig, to ensure that 
 # Step 5 - Submitting the assembly and annotation
 Follow the steps on the [WGS submission page](https://submit.ncbi.nlm.nih.gov/subs/wgs/)
 * Click **New submission**
-* Submission type - Select from between single genome and multiple/batch genome submission
+* Submission type - Select either single genome or multiple/batch genome submission
 * 1 - Submitter
   * Enter your contact details - name, email address and postal address
 * 2 - General info
@@ -140,7 +140,7 @@ NCBI will email any queries they have, or any corrections that need to be made
 ## Submitting raw read data
 Follow the steps on the [Sequence Read Archive (SRA) submission page](https://submit.ncbi.nlm.nih.gov/subs/sra/)
 * On the main SRA submission page, before clicking New Submission, click the **FTP upload** dropdown; this will give you instructions on how and where to upload your raw reads via FTP
-* 
+* **Add information on zipping and uploading the files**
 * Click **New submission**
 * 1 - Submitter
   * Enter your contact details - name, email address and postal address
@@ -150,15 +150,19 @@ Follow the steps on the [Sequence Read Archive (SRA) submission page](https://su
 * 3 - SRA Metadata
   * Upload the metadata file (tab-delimited file or Excel spreadsheet) completed in the previous section
 * 4 - Files
-  *
+  * **To be completed**
 * 5 - Overview
-  *
+  * **To be completed**
 
-# Step 6 - Running methylation analysis
-**To be completed**
-
-# Step 7 - Submitting methylation data
+# Step 5 - Submitting methylation data
 ## Running methylation analysis
+* In SMRT Portal, run a job using the protocol RS_Modification_and_Motif_Analysis.1
+  * Select the relevant SMRT Cell dataset, and the final assembly reference for the sample
+* Once the job is complete, the results can be obtained in one of two ways:
+  * Download directly from SMRT Portal (although these file appear to be smaller than it ought to be, based on personal experience)
+  * Copy the files directly from Albiorix - /home/smrtanalysis/userdata/jobs/path_to_job/data
+* Download **modifications.csv.gz**, **modifications.gff.gz**, **motif_summary.csv** and **motifs.gff.gz**, and unzip as required
+
 ## Submitting analysis results
 **To be completed**
 * If there are issues with submitting this data, it can be achieved via Albiorix instead
