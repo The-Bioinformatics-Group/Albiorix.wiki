@@ -83,10 +83,45 @@ Before anything else, BLAST the genes at the end of each contig, to ensure that 
   * One common 'error' noted is when deprecated EC numbers have been used; a .ecn file will be created by tbl2asn listing the EC number changes made to each contig's resultant .sqn file, and these results can be used to correct your .tbl file if you intend to run tbl2asn again after correcting any errors
   * Another common error noted in the errorsummary.val output file is WARNING: SEQ_FEAT.CollidingGeneNames; this occurs when multiple genes share the same name, often as a result of the removal of the suffixes '_1', '_2', etc. recommended above; this can be safely disregarded
 * Once a final .sqn file has been generated or each contig, run the .sqn files through the [consistency checker on the NCBI website](https://www.ncbi.nlm.nih.gov/genomes/frameshifts/frameshifts.cgi), which will inform of any problematic sequence overlaps and possible pseudogenes
+  * A common issue here is overlapping genes; if you wish to look at these manually, BLASTx the sequence encompassing both genes, although the consistency checker also does this
   * Any issues highlighted by this checker and not addressed will be brought up by NCBI staff when submitting the genome
 
 # Step 5 - Submitting the assembly and annotation
-**To be completed**
+Follow the steps on the [WGS submission page](https://submit.ncbi.nlm.nih.gov/subs/wgs/)
+* Submission type - Select from between single genome and multiple/batch genome submission
+* 1 - Submitter
+  * Enter your contact details - name, email address and postal address
+* 2 - General info
+  * Give the BioProject and BioSample reference numbers relevant to the project
+  * Specify when you want the project information to be released - immediately or on a specified date
+  * If you didn't include the structured comment mentioned in the previous section, you can include genome assembly metadata here instead
+  * Answer a handful of yes/no questions
+    * Did your sample include the full genome?
+    * Is this the final version?
+    * Is it a _de novo_ assembly?
+    * Is it an update of existing submission?
+  * Name the submission (e.g. by giving the species and strain)
+  * Enter any private comments to NCBI staff regarding the submission (internal use by NCBI only)
+* 3 - Source
+  * Give the name and address of the PI from whom the bacteria and/or source DNA can be obtained
+  * Specify whether or not you would like NCBI to annotate the genome on your behalf (even if you select 'No', a version which they annotate appears to become available on the NCBI ftp site anyway)
+* 4 - Files
+  * Choose from one of the following options regarding your assembly:
+    * Each chromosome is in a single sequence and there are no extra sequences
+    * One or more chromosomes are still in multiple pieces and/or some sequences are not assembled into chromosomes
+    * We are submitting just the AGP file(s) for a genome assembly; the components of the AGP file are already in GenBank
+  * Select the file type you will be uploading - .sqn or fasta
+  * Upload each of the .sqn/fasta files for your assembly
+    * Files larger than 2GB require the Aspera Connect plugin (which is now incompatible with Firefox)
+* (Gaps)
+  * (If there are any Ns in the sequence, you will be asked for additional information regarding these)
+* 5 - Assignment
+  * Answer whether any sequences belong to a plasmid, and whether the organism has only one chromosome
+  * Specify which of the uploaded sequences are chromosomes and which are plasmids
+    * Note whether each replicon is complete and/or circular
+* 6 - Overview
+  * Check details prior to submission
+NCBI will email any queries they have, or any corrections that need to be made
 
 # Step 6 - Submitting raw reads to SRA
 **To be completed**
