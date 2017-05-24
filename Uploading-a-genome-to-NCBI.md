@@ -158,10 +158,8 @@ Follow the steps on the [Sequence Read Archive (SRA) submission page](https://su
 ## Running methylation analysis
 * In SMRT Portal, run a job using the protocol RS_Modification_and_Motif_Analysis.1
   * Select the relevant SMRT Cell dataset, and the final assembly reference for the sample
-* Once the job is complete, the results can be obtained in one of two ways:
-  * Download directly from SMRT Portal (although these file appear to be smaller than it ought to be, based on personal experience)
-  * Copy the files directly from Albiorix - /home/smrtanalysis/userdata/jobs/path_to_job/data
 * Download **modifications.csv.gz**, **modifications.gff.gz**, **motif_summary.csv** and **motifs.gff.gz**, and unzip as required
+  * This can be downloaded either directly from SMRT Portal, or from Albiorix - /home/smrtanalysis/userdata/jobs/path_to_job/data
 
 ## Submitting analysis results
 **To be completed**
