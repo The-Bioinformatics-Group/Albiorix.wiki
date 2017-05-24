@@ -87,3 +87,13 @@ Before anything else, BLAST the genes at the end of each contig, to ensure that 
 
 # Step 5 - Submitting the assembly and annotation
 **To be completed**
+
+# Step 6 - Submitting raw reads to SRA
+**To be completed**
+
+# Step 7 - Submitting methylation data
+**To be completed**
+* If there are issues with submitting this data, it can be achieved via Albiorix instead
+  * `ssh -X -Y username@albiorix.bioenv.gu.se`
+  * `firefox &`
+  * This appears to allow upload of the data without issues
