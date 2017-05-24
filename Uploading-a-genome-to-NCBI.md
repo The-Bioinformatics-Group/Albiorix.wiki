@@ -120,7 +120,8 @@ Follow the steps on the [WGS submission page](https://submit.ncbi.nlm.nih.gov/su
   * Specify which of the uploaded sequences are chromosomes and which are plasmids
     * Note whether each replicon is complete and/or circular
 * 6 - Overview
-  * Check details prior to submission  
+  * Check details prior to submission
+
 NCBI will email any queries they have, or any corrections that need to be made
 
 # Step 6 - Submitting raw reads to SRA
