@@ -3,6 +3,7 @@ Create an account on NCBI [here](https://www.ncbi.nlm.nih.gov/account/register/)
 
 # Step 2 - Register a BioProject
 Follow the steps on the [BioProject submission page](https://submit.ncbi.nlm.nih.gov/subs/bioproject/)
+* Click **New submission**
 * 1 - Submitter
   * Enter your contact details - name, email address and postal address
 * 2 - Project Type
@@ -25,6 +26,7 @@ Follow the steps on the [BioProject submission page](https://submit.ncbi.nlm.nih
 
 # Step 3 - Register a BioSample
 Follow the steps on the [BioSample submission page](https://submit.ncbi.nlm.nih.gov/subs/biosample/)
+* Click **New submission**
 * 1 - Submitter
   * Enter your contact details - name, email address and postal address
 * 2 - General Info
@@ -88,6 +90,7 @@ Before anything else, BLAST the genes at the end of each contig, to ensure that 
 
 # Step 5 - Submitting the assembly and annotation
 Follow the steps on the [WGS submission page](https://submit.ncbi.nlm.nih.gov/subs/wgs/)
+* Click **New submission**
 * Submission type - Select from between single genome and multiple/batch genome submission
 * 1 - Submitter
   * Enter your contact details - name, email address and postal address
@@ -124,10 +127,39 @@ Follow the steps on the [WGS submission page](https://submit.ncbi.nlm.nih.gov/su
 
 NCBI will email any queries they have, or any corrections that need to be made
 
-# Step 6 - Submitting raw reads to SRA
+# Step 4 - Submitting raw reads to SRA
+## Obtaining raw read data
+* Raw read data is saved on Albiorix
+  * For example, SMRT data is saved at `/home/smrtanalysis/userdata/inputs_dropbox`
+    * Going any deeper into the file structure requires `sudo` rights
+  * Copy the four required data files - **insert names here** - from the relevant directory into a directory for which you have normal permissions
+  * Change the permissions for these files using `chmod -755 filenames`
+  * Tar and zip the files together
+  * Download either a [tab-delimited file](ftp://ftp-trace.ncbi.nlm.nih.gov/sra/metadata_table/SRA_metadata_acc.tsv) or an [Excel spreadsheet](ftp://ftp-trace.ncbi.nlm.nih.gov/sra/metadata_table/SRA_metadata_acc.xlsx), and fill in the required metadata for the submission
+
+## Submitting raw read data
+Follow the steps on the [Sequence Read Archive (SRA) submission page](https://submit.ncbi.nlm.nih.gov/subs/sra/)
+* On the main SRA submission page, before clicking New Submission, click the **FTP upload** dropdown; this will give you instructions on how and where to upload your raw reads via FTP
+* 
+* Click **New submission**
+* 1 - Submitter
+  * Enter your contact details - name, email address and postal address
+* 2 - General info
+  * Specify the BioProject reference number, and state whether you need to create a new BioSample for the submission
+  * Specify when you want the project information to be released - immediately or on a specified date
+* 3 - SRA Metadata
+  * Upload the metadata file (tab-delimited file or Excel spreadsheet) completed in the previous section
+* 4 - Files
+  *
+* 5 - Overview
+  *
+
+# Step 6 - Running methylation analysis
 **To be completed**
 
 # Step 7 - Submitting methylation data
+## Running methylation analysis
+## Submitting analysis results
 **To be completed**
 * If there are issues with submitting this data, it can be achieved via Albiorix instead
   * `ssh -X -Y username@albiorix.bioenv.gu.se`
