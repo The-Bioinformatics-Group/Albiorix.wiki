@@ -130,12 +130,12 @@ NCBI will email any queries they have, or any corrections that need to be made
 # Step 4 - Submitting raw reads to SRA
 ## Obtaining raw read data
 * Raw read data is saved on Albiorix
-  * For example, SMRT data is saved at `/home/smrtanalysis/userdata/inputs_dropbox`
-    * Going any deeper into the file structure requires `sudo` rights
-  * Copy the four required data files - **insert names here** - from the relevant directory into a directory for which you have normal permissions
-  * Change the permissions for these files using `chmod -755 filenames`
-  * Tar and zip the files together
-  * Download either a [tab-delimited file](ftp://ftp-trace.ncbi.nlm.nih.gov/sra/metadata_table/SRA_metadata_acc.tsv) or an [Excel spreadsheet](ftp://ftp-trace.ncbi.nlm.nih.gov/sra/metadata_table/SRA_metadata_acc.xlsx), and fill in the required metadata for the submission
+  * For example, SMRT data is saved at `/home/smrtanalysis/userdata/inputs_dropbox/path_to_sample/run1/C01_1/Analysis_Results/`
+    * Going any deeper into the file structure than `input_dropbox` requires `sudo` rights
+  * Copy the four required data files - one bas.h5 file and three bax.h5 files - from the relevant directory into a directory for which you have normal permissions
+  * Change the permissions for these files using `chmod 755 filenames` (`chmod 755 *.h5` ought to work)
+  * Make a note of the full filenames, then tarball and zip the files together
+  * Download either a [tab-delimited file](ftp://ftp-trace.ncbi.nlm.nih.gov/sra/metadata_table/SRA_metadata_acc.tsv) or an [Excel spreadsheet](ftp://ftp-trace.ncbi.nlm.nih.gov/sra/metadata_table/SRA_metadata_acc.xlsx), fill in the required metadata for the submission, and save the file as a tab-delimited .txt/.tsv file (if you downloaded the Excel spreadsheet version, save only the second sheet)
 
 ## Submitting raw read data
 Follow the steps on the [Sequence Read Archive (SRA) submission page](https://submit.ncbi.nlm.nih.gov/subs/sra/)
@@ -150,16 +150,18 @@ Follow the steps on the [Sequence Read Archive (SRA) submission page](https://su
 * 3 - SRA Metadata
   * Upload the metadata file (tab-delimited file or Excel spreadsheet) completed in the previous section
 * 4 - Files
-  * **To be completed**
+  * Files can be uploaded in one of two ways:
+    * Directly via HTTP or the Aspera Connect plug-in
+    * Via FTP, as mentioned at the beginning of this section
 * 5 - Overview
-  * **To be completed**
+  * Check details prior to submission
 
 # Step 5 - Submitting methylation data
 ## Running methylation analysis
 * In SMRT Portal, run a job using the protocol RS_Modification_and_Motif_Analysis.1
   * Select the relevant SMRT Cell dataset, and the final assembly reference for the sample
 * Download **modifications.csv.gz**, **modifications.gff.gz**, **motif_summary.csv** and **motifs.gff.gz**, and unzip as required
-  * This can be downloaded either directly from SMRT Portal, or from Albiorix - /home/smrtanalysis/userdata/jobs/path_to_job/data
+  * This can be downloaded either directly from SMRT Portal, or from Albiorix - /home/smrtanalysis/userdata/jobs/path_to_job/data/
 
 ## Submitting analysis results
 **To be completed**
