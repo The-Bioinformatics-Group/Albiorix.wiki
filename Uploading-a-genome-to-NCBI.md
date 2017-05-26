@@ -125,7 +125,7 @@ Follow the steps on the [WGS submission page](https://submit.ncbi.nlm.nih.gov/su
 * 6 - Overview
   * Check details prior to submission
 
-NCBI will email any queries they have, or any corrections that need to be made
+NCBI will email any queries they have, or any corrections that need to be made; otherwise, you should receive the accession number(s) in a few days
 
 # Step 4 - Submitting raw reads to SRA
 ## Obtaining raw read data
@@ -140,7 +140,6 @@ NCBI will email any queries they have, or any corrections that need to be made
 ## Submitting raw read data
 Follow the steps on the [Sequence Read Archive (SRA) submission page](https://submit.ncbi.nlm.nih.gov/subs/sra/)
 * On the main SRA submission page, before clicking New Submission, click the **FTP upload** dropdown; this will give you instructions on how and where to upload your raw reads via FTP
-* **Add information on zipping and uploading the files**
 * Click **New submission**
 * 1 - Submitter
   * Enter your contact details - name, email address and postal address
@@ -164,8 +163,22 @@ Follow the steps on the [Sequence Read Archive (SRA) submission page](https://su
   * This can be downloaded either directly from SMRT Portal, or from Albiorix - /home/smrtanalysis/userdata/jobs/path_to_job/data/
 
 ## Submitting analysis results
-**To be completed**
-* If there are issues with submitting this data, it can be achieved via Albiorix instead
-  * `ssh -X -Y username@albiorix.bioenv.gu.se`
-  * `firefox &`
-  * This appears to allow upload of the data without issues
+Follow the steps on the [Supplementary Files submission page](https://submit.ncbi.nlm.nih.gov/subs/supfiles/)
+* Click **New submission**
+* 1 - Submitter
+  * Enter your contact details - name, email address and postal address
+* 2 - Data Type
+  * Select the type of supplementary data being uploaded
+    * BioNano Maps
+    * Beta-lactamase gene
+    * PacBio methylation data (**this is the option to which the rest of this tutorial refers**)
+* 3 - General Info
+  * Specify the BioProject and BioSample reference number(s), and the genome accession number(s)
+  * Specify when you want the project information to be released - immediately or on a specified date
+* 4 - Files
+  * Upload the four methylation data files mentioned above
+    * If there are issues with uploading this data, it can be achieved via Albiorix instead
+      * `ssh -X -Y username@albiorix.bioenv.gu.se`
+      * `firefox &`
+* 5 - Overview
+  * Check details prior to submission
