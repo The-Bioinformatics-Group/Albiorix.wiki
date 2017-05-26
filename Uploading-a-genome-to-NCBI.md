@@ -180,5 +180,6 @@ Follow the steps on the [Supplementary Files submission page](https://submit.ncb
     * If there are issues with uploading this data, it can be achieved via Albiorix instead
       * `ssh -X -Y username@albiorix.bioenv.gu.se`
       * `firefox &`
+      * Log into NCBI in the new Albiorix Firefox window, and return to this step
 * 5 - Overview
   * Check details prior to submission
