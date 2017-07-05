@@ -68,7 +68,7 @@ These pages contains information about the Albiorix computer cluster and are int
 * [correct uncorrected ECtools reads with LSC](https://github.com/sylvietesson/Tutorials/wiki/Run-LSC-correction-from-uncorrected-ECtools-long-reads)
 
 ### NCBI
-* [Uploading a genome to NCBI](https://github.com/The-Bioinformatics-Group/Albiorix/wiki/Uploading-a-genome-to-NCBI)
+* [Submitting a genome to NCBI](https://github.com/The-Bioinformatics-Group/Albiorix/wiki/Submitting-a-genome-to-NCBI)
 
 
 ### Miscellaneous programs
