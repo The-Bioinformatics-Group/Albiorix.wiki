@@ -71,7 +71,7 @@ Before anything else, BLAST the genes at the end of each contig, to ensure that 
   * For the sake of tidiness, consider removing '_1', '_2', etc. from the ends of gene names
   * If the GenBank was produced using the [GenBank_Consensus.py](https://github.com/MattPinder/MastersProject/blob/master/Scripts/GenBank_Consensus.py) script, remove any /note fields stating 'From [filename].gbk' or 'Both records hypothetical'
     * Similarly, remove any /inference fields stating 'Similar to *.fasta'
-      * `sed -i '/.fasta/d' *.tbl` will achieve this, but use `grep ".fasta"` first just in case
+      * `sed -i '/.fasta/d' *.gbk` will achieve this, but use `grep ".fasta"` first just in case
   * Check the more obscure feature types, like 'ncRNA_class', to ensure they are what they claim to be
 * When all alterations have been made, separate the GenBank file - one contig/replicon per file
 
