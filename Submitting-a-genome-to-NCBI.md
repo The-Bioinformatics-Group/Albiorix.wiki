@@ -130,7 +130,7 @@ NCBI will email any queries they have, or any corrections that need to be made; 
 # Step 4 - Submitting raw reads to SRA
 ## Obtaining raw read data
 * Raw read data is saved on Albiorix
-  * For example, SMRT data is saved at `/home/smrtanalysis/userdata/inputs_dropbox/path_to_sample/run1/C01_1/Analysis_Results/`
+  * For example, SMRT data is saved at `/home/smrtanalysis/userdata/inputs_dropbox/path_to_sample/run1/.../Analysis_Results/`
     * Going any deeper into the file structure than `input_dropbox` requires `sudo` rights
   * Copy the four required data files - one bas.h5 file and three bax.h5 files - from the relevant directory into a directory for which you have normal permissions
   * Change the permissions for these files using `chmod 755 filenames` (`chmod 755 *.h5` ought to work)
