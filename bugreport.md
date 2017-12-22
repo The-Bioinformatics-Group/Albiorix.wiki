@@ -16,4 +16,4 @@ Use this command if you have difficulty running a particular program. Let's say 
 
     [mtop@albiorix analyses]$ bugreport qmb4.sh tic20.nex
 
-...and follow the instructions on the screen. The program will collect information about your environmental setting, the state of Albiorix and other information that is helpful when debuging your command. This information is then stored in a directory only accessable by the system administrators. The code and information about what kind of information that is collected can be found [here.](https://github.com/mtop/albiorix/blob/master/bugreport)
+...and follow the instructions on the screen. The program will collect information about your environmental setting, the state of Albiorix and other information that is helpful when debuging your command. This information is then stored in `/usr/local/bugreports`. Post your bugreport on the Albiorix Slack group's `bugreport` channel to get support from other users of Albiorix. The code and information about what kind of information that is collected can be found [here.](https://github.com/mtop/albiorix/blob/master/bugreport)
