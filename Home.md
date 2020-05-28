@@ -70,7 +70,7 @@ These pages contains information about the Albiorix computer cluster and are int
 ### NCBI
 * [Submitting a genome to NCBI](https://github.com/The-Bioinformatics-Group/Albiorix/wiki/Submitting-a-genome-to-NCBI)
 
-## IGV
+### IGV
 * [Loading IGV data from Albiorix](https://github.com/The-Bioinformatics-Group/Albiorix/wiki/Loading-IGV-data-from-Albiorix)
 
 ### Miscellaneous programs
