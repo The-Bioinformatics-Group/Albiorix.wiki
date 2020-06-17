@@ -9,7 +9,7 @@ While IGV isn't currently installed on Albiorix, it is possible to load data sto
 3. Restart IGV. You will be asked to authenticate (the username and password can be provided on request).
 
 4. To load a genome, open **Genomes** > **Load Genome From Server**, and select the desired genome.
-  * Hovering over a gene model in the Gene track will display a tooltip, which will show the gene name (currently from a quick and dirty annotation), in addition to the gene ID which is displayed by default
+   * Hovering over a gene model in the Gene track will display a tooltip, which will show the gene name (currently from a quick and dirty annotation), in addition to the gene ID which is displayed by default
 
 5. To load data tracks, open **File** > **Load From Server**, tick the desired data, and click OK
    * Note that depending on your hardware, loading too many tracks at once may result in 'Out of Memory' errors, and may be hard to view on smaller displays.
